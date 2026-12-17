@@ -1,7 +1,9 @@
 {
   "name": "unkey",
-  "version": "1.0.0",
-  "description": "Connects Cursor to Unkey's MCP server so agents can manage Unkey APIs, keys, rate limits and Unkey's compute platform deployments.",
+  "displayName": "Unkey",
+  "version": "1.1.0",
+  "description": "Connects Cursor to Unkey's MCP server and includes Unkey's agent skills for API management and Unkey's compute platform.",
+  "keywords": ["unkey", "api-keys", "rate-limits", "compute", "mcp"],
   "author": {
     "name": "Unkey",
     "email": "support@unkey.com"

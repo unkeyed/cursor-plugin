@@ -1,12 +1,21 @@
 # Unkey
 
-Connects Cursor to Unkey's MCP server so agents can manage Unkey APIs, keys, rate limits and Unkey's compute platform deployments.
+Connects Cursor to Unkey. One install adds Unkey's MCP server and three agent skills. Unkey is a compute platform for web apps, APIs, servers, and more, plus API management.
+
+## What's included
+
+- **MCP server.** The `unkey` server at `https://mcp.unkey.com/`. After you sign in, an agent can manage APIs, keys, rate limits, and projects on Unkey's compute platform.
+- **Skills.** `unkey-overview`, `unkey-api-management`, and `unkey-compute`. They explain the products, integrate API management, and ship a web app, API, static site, or backend service on the compute platform.
+
+The skills are copied from [unkeyed/skills](https://github.com/unkeyed/skills) at commit [`63d17cdcf71686cf83ed464166816e0e23e1d087`](https://github.com/unkeyed/skills/commit/63d17cdcf71686cf83ed464166816e0e23e1d087) on `main` (2026-12-17). Cursor loads skills from files inside this plugin. These copies are the files an install uses. When that repository changes, copy the updated `SKILL.md` files into `skills/` here.
+
+This repository lists one plugin in `.cursor-plugin/marketplace.json`. Importing the repository from GitHub, or installing the plugin from a marketplace, adds the server and the skills together. After you install it, open Customize in the sidebar. Check that unkey is listed and turned on, and that the three skills appear under Skills.
 
 ## Connect your client
 
 Add the server URL with no headers. When Cursor connects, it opens Unkey in your browser so you can sign in.
 
-This plugin adds that server for you. After you install it, open Customize in the sidebar and check that unkey is listed and turned on.
+This plugin adds that server for you.
 
 To add the server by hand, open `~/.cursor/mcp.json` to use Unkey in every project, or `.cursor/mcp.json` in a project to use it there only:
 

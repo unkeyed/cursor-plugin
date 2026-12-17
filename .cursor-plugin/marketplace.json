@@ -1,0 +1,18 @@
+{
+  "name": "unkey",
+  "owner": {
+    "name": "Unkey",
+    "email": "support@unkey.com"
+  },
+  "metadata": {
+    "description": "Unkey for Cursor. One plugin connects the Unkey MCP server and includes Unkey's agent skills.",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "unkey",
+      "source": ".",
+      "description": "Connects Cursor to Unkey's MCP server and includes Unkey's agent skills for API management and Unkey's compute platform."
+    }
+  ]
+}
